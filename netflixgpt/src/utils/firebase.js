@@ -8,7 +8,7 @@ import { getAuth } from "firebase/auth";
 // Your web app's Firebase configuration
 // For Firebase JS SDK v7.20.0 and later, measurementId is optional
 const firebaseConfig = {
-  apiKey: "AIzaSyA5xBcRvxzYRGnoBwvAIOKAzZlZpjss3GI",
+  apiKey: process.env.REACT_APP_FIREBASE_API_KEY,
   authDomain: "netflixgpt-d4422.firebaseapp.com",
   projectId: "netflixgpt-d4422",
   storageBucket: "netflixgpt-d4422.appspot.com",
